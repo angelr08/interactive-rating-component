@@ -1,0 +1,110 @@
+:root {
+    --main-font: "Overpass", sans-serif;
+    --orange: hsl(25, 97%, 53%);
+    --grey-500: hsl(217, 12%, 63%);
+    --grey-900: hsl(213, 19%, 18%);
+    --grey-950: hsl(216, 12%, 8%);
+    --grey-sphere: hsl(215, 18%, 25%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 6.25%;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: var(--main-font);
+    font-optical-sizing: auto;
+    display: grid;
+    place-items: center;
+    background: var(--grey-950);
+}
+
+.invisible {
+    display: none;
+}
+
+main {
+    width: 90%;
+    max-width: 375px;
+    min-width: 310px;
+    background: var(--grey-900);
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 16px;
+}
+
+.star-container {
+    width: 100%;
+}
+
+.star-sphere {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    background: var(--grey-sphere);
+    display: grid;
+    place-items: center;
+}
+
+h2 {
+    font-size: 24rem;
+    color: white;
+    font-weight: 700;
+}
+
+p {
+    font-size: 15rem;
+    color: white;
+    font-weight: 500;
+    line-height: 22px;
+}
+
+.rating-container {
+    width: 100%;
+    color: var(--grey-500);
+    font-size: 16rem;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+button {
+    width: 100%;
+    background: var(--orange);
+    color: black;
+    font-size: 16rem;
+    font-weight: 700;
+    outline: none;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 20px;
+}
+
+.rating-container div:hover, button:hover {
+    background: white;
+    color: var(--grey-950);
+    cursor: pointer;
+}
+
+/*Thank you card*/
+
+.score {
+    padding: 8px 12px;
+    background: var(--grey-sphere);
+    border-radius: 16px;
+}
+
+.score p {
+    color: var(--orange);
+}
