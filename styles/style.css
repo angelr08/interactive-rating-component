@@ -31,6 +31,8 @@ body {
     display: none;
 }
 
+/*main*/
+
 main {
     width: 90%;
     max-width: 375px;
@@ -107,4 +109,9 @@ button {
 
 .score p {
     color: var(--orange);
+}
+
+.selected {
+    background: var(--orange);
+    color: black;
 }
